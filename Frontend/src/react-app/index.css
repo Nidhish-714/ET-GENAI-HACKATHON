@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Deep navy and emerald fintech palette */
+    --background: 220 20% 97%;
+    --foreground: 222 47% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 15%;
+    --primary: 222 47% 15%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 47% 15%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 160 84% 39%;
+    --radius: 0.5rem;
+
+    /* Fintech specific colors */
+    --emerald: 160 84% 39%;
+    --emerald-light: 160 76% 95%;
+    --navy: 222 47% 15%;
+    --navy-light: 222 47% 25%;
+    --amber: 38 92% 50%;
+    --amber-light: 38 100% 95%;
+    --gain: 160 84% 39%;
+    --loss: 0 84% 60%;
+
+    /* Chart colors */
+    --chart-1: 160 84% 39%;
+    --chart-2: 222 47% 25%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 262 83% 58%;
+    --chart-5: 199 89% 48%;
+    
+    --sidebar: 222 47% 15%;
+    --sidebar-foreground: 220 14% 96%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 20%;
+    --sidebar-accent-foreground: 220 14% 96%;
+    --sidebar-border: 222 47% 25%;
+    --sidebar-ring: 160 84% 39%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 220 14% 96%;
+    --card: 222 47% 15%;
+    --card-foreground: 220 14% 96%;
+    --popover: 222 47% 15%;
+    --popover-foreground: 220 14% 96%;
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 47% 20%;
+    --secondary-foreground: 220 14% 96%;
+    --muted: 222 47% 18%;
+    --muted-foreground: 220 9% 60%;
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 222 47% 25%;
+    --input: 222 47% 25%;
+    --ring: 160 84% 39%;
+
+    --emerald: 160 84% 45%;
+    --emerald-light: 160 76% 15%;
+    --navy: 222 47% 20%;
+    --navy-light: 222 47% 30%;
+    --amber: 38 92% 55%;
+    --amber-light: 38 100% 15%;
+    --gain: 160 84% 45%;
+    --loss: 0 72% 55%;
+
+    --chart-1: 160 84% 45%;
+    --chart-2: 222 47% 40%;
+    --chart-3: 38 92% 55%;
+    --chart-4: 262 80% 65%;
+    --chart-5: 199 89% 55%;
+
+    --sidebar: 222 47% 11%;
+    --sidebar-foreground: 220 14% 96%;
+    --sidebar-primary: 160 84% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 18%;
+    --sidebar-accent-foreground: 220 14% 96%;
+    --sidebar-border: 222 47% 25%;
+    --sidebar-ring: 160 84% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter Variable", "Inter", system-ui, sans-serif;
+  }
+
+  button:not([disabled]),
+  [role="button"]:not([disabled]) {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .text-gain {
+    color: hsl(var(--gain));
+  }
+  
+  .text-loss {
+    color: hsl(var(--loss));
+  }
+  
+  .bg-emerald-soft {
+    background-color: hsl(var(--emerald-light));
+  }
+  
+  .bg-amber-soft {
+    background-color: hsl(var(--amber-light));
+  }
+  
+  .gradient-navy {
+    background: linear-gradient(135deg, hsl(222 47% 15%) 0%, hsl(222 47% 22%) 100%);
+  }
+  
+  .gradient-emerald {
+    background: linear-gradient(135deg, hsl(160 84% 39%) 0%, hsl(160 84% 32%) 100%);
+  }
+}
